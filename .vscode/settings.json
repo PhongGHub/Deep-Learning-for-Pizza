@@ -1,0 +1,12 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/venv/bin/python",
+    "python.linting.enabled": false,
+    "[python]": {
+        "editor.formatOnSave": false
+    },
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/venv/lib/python3.12/site-packages"
+    ],
+    "python.analysis.typeCheckingMode": "off",
+    "pylance.analysis.typeCheckingMode": "off"
+}

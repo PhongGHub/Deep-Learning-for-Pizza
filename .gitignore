@@ -4,7 +4,6 @@ env/
 ENV/
 
 # IDE and editor
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -30,14 +29,6 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
-
-# Images (optional, remove if you want to track)
-*.jpg
-*.png
-*.gif
-
-# Model files (large files)
-*.pth
 
 # OS
 .DS_Store
